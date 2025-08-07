@@ -1,0 +1,27 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.banner-img{
+    width: 100%;
+    height: 100vh;
+}
+.text{
+    left: 330px;
+    top: 260px;
+
+}
+.bi-cart-fill , .bi-laptop, .bi-lock-fill{
+    font-size: 100px;
+    color: white;
+    padding: 24px 40px;
+    border-radius: 50%;
+}
+.icon{
+    font-size: 30px;
+    padding: 0 15px;
+}
+.fs{
+    font-size: 18px;
+}
